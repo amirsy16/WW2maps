@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "event_021",
+    "title": { "en": "Winter War — Soviet Invasion of Finland", "id": "Perang Musim Dingin — Invasi Soviet ke Finlandia" },
+    "date": "1939-11-30",
+    "coordinates": { "lat": 60.169857, "lng": 24.938379 },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "The Soviet Union invaded Finland on November 30, 1939. Despite overwhelming superiority, the Red Army suffered enormous losses against Finnish defenses. Finland signed a peace treaty in March 1940, ceding territory but retaining independence.",
+      "id": "Uni Soviet menginvasi Finlandia pada 30 November 1939. Meskipun memiliki keunggulan luar biasa, Tentara Merah mengalami kerugian besar melawan pertahanan Finlandia. Finlandia menandatangani perjanjian damai pada Maret 1940, menyerahkan wilayah tetapi mempertahankan kemerdekaannya."
+    },
+    "metadata": {
+      "commander": "Marshal Carl Gustaf Mannerheim (Finland), Marshal Kliment Voroshilov (USSR)",
+      "casualty_estimate": {
+        "en": "~25,000 Finnish casualties; ~125,000–170,000 Soviet killed",
+        "id": "~25.000 korban Finlandia; ~125.000–170.000 tentara Soviet tewas"
+      }
+    }
+  },
+  {
+    "id": "event_022",
+    "title": { "en": "Invasion of Denmark and Norway", "id": "Invasi Denmark dan Norwegia" },
+    "date": "1940-04-09",
+    "coordinates": { "lat": 59.913868, "lng": 10.752245 },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "Operation Weserübung on April 9, 1940 saw Germany simultaneously invade Denmark and Norway to secure iron ore supply routes and naval bases. Denmark fell within hours; Norway resisted until June 10, 1940.",
+      "id": "Operasi Weserübung pada 9 April 1940 melihat Jerman secara bersamaan menginvasi Denmark dan Norwegia untuk mengamankan jalur pasokan bijih besi dan pangkalan angkatan laut. Denmark jatuh dalam hitungan jam; Norwegia bertahan hingga 10 Juni 1940."
+    },
+    "metadata": {
+      "commander": "Gen. Nikolaus von Falkenhorst (Germany), Gen. Otto Ruge (Norway)",
+      "casualty_estimate": {
+        "en": "~5,500 Norwegian casualties; ~3,700 German casualties",
+        "id": "~5.500 korban Norwegia; ~3.700 korban Jerman"
+      }
+    }
+  },
+  {
+    "id": "event_023",
+    "title": { "en": "The London Blitz", "id": "Blitz London" },
+    "date": "1940-09-07",
+    "coordinates": { "lat": 51.507446, "lng": -0.127765 },
+    "type": "air_battle",
+    "side": "axis",
+    "importance": 8,
+    "description": {
+      "en": "Germany began an intensive bombing campaign against London and other British cities from September 7, 1940 to May 10, 1941. Despite massive civilian casualties and destruction, British morale held and the Luftwaffe failed its strategic objective.",
+      "id": "Jerman memulai kampanye pengeboman intensif terhadap London dan kota-kota Inggris lainnya dari 7 September 1940 hingga 10 Mei 1941. Meski korban sipil dan kerusakan masif, semangat Inggris bertahan dan Luftwaffe gagal mencapai tujuan strategisnya."
+    },
+    "metadata": {
+      "commander": "Reichsmarschall Hermann Göring (Luftwaffe), Air Marshal Hugh Dowding (RAF)",
+      "casualty_estimate": {
+        "en": "~43,000 British civilians killed; ~1 million homes damaged or destroyed",
+        "id": "~43.000 warga sipil Inggris tewas; ~1 juta rumah rusak atau hancur"
+      }
+    }
+  },
+  {
+    "id": "event_024",
+    "title": { "en": "Italian Invasion of Greece", "id": "Invasi Italia ke Yunani" },
+    "date": "1940-10-28",
+    "coordinates": { "lat": 39.624233, "lng": 20.809734 },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 6,
+    "description": {
+      "en": "Mussolini ordered the invasion of Greece from Albania on October 28, 1940, without informing Hitler. Greek forces repelled the Italians and launched a counteroffensive into Albania, forcing Germany to intervene in April 1941.",
+      "id": "Mussolini memerintahkan invasi ke Yunani dari Albania pada 28 Oktober 1940, tanpa memberi tahu Hitler. Pasukan Yunani berhasil memukul mundur Italia dan melancarkan serangan balik ke Albania, memaksa Jerman untuk ikut campur pada April 1941."
+    },
+    "metadata": {
+      "commander": "Gen. Sebastiano Visconti Prasca (Italy), Gen. Alexandros Papagos (Greece)",
+      "casualty_estimate": {
+        "en": "~40,000 Italian casualties; ~14,000 Greek casualties (Greco-Italian War phase)",
+        "id": "~40.000 korban Italia; ~14.000 korban Yunani (fase Perang Yunani-Italia)"
+      }
+    }
+  },
+  {
+    "id": "event_025",
+    "title": { "en": "Sinking of the Bismarck", "id": "Penenggelaman Kapal Bismarck" },
+    "date": "1941-05-27",
+    "coordinates": { "lat": 48.100000, "lng": -16.120000 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "After sinking HMS Hood on May 24, 1941, the German battleship Bismarck was hunted across the North Atlantic and sunk by the Royal Navy on May 27. The loss was a major blow to German naval prestige.",
+      "id": "Setelah menenggelamkan HMS Hood pada 24 Mei 1941, kapal perang Jerman Bismarck diburu melintasi Atlantik Utara dan ditenggelamkan oleh Angkatan Laut Kerajaan pada 27 Mei. Kerugian ini merupakan pukulan besar bagi prestise angkatan laut Jerman."
+    },
+    "metadata": {
+      "commander": "Adm. Günther Lütjens (Germany, Bismarck), Adm. John Tovey (Royal Navy)",
+      "casualty_estimate": {
+        "en": "2,200+ German sailors killed (only 116 survivors); HMS Hood lost with 1,415 men",
+        "id": "2.200+ pelaut Jerman tewas (hanya 116 selamat); HMS Hood tenggelam dengan 1.415 awak"
+      }
+    }
+  },
+  {
+    "id": "event_026",
+    "title": { "en": "Battle of Moscow", "id": "Pertempuran Moskow" },
+    "date": "1941-10-02",
+    "coordinates": { "lat": 55.755826, "lng": 37.617299 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "Operation Typhoon, Germany's drive on Moscow (October 1941 – January 1942), was halted by Soviet resistance and the brutal Russian winter. The Soviet counteroffensive in December 1941 was Germany's first major strategic setback.",
+      "id": "Operasi Typhoon, serangan Jerman ke Moskow (Oktober 1941 – Januari 1942), dihentikan oleh perlawanan Soviet dan musim dingin Rusia yang brutal. Serangan balasan Soviet pada Desember 1941 merupakan kemunduran strategis besar pertama Jerman."
+    },
+    "metadata": {
+      "commander": "Field Marshal Fedor von Bock (Germany), Marshal Georgy Zhukov (Soviet)",
+      "casualty_estimate": {
+        "en": "~248,000–400,000 German casualties; ~650,000–1,280,000 Soviet casualties",
+        "id": "~248.000–400.000 korban Jerman; ~650.000–1.280.000 korban Soviet"
+      }
+    }
+  },
+  {
+    "id": "event_027",
+    "title": { "en": "Invasion of Yugoslavia and Greece", "id": "Invasi Yugoslavia dan Yunani" },
+    "date": "1941-04-06",
+    "coordinates": { "lat": 44.804080, "lng": 20.465000 },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "Germany, Italy, Hungary, and Bulgaria launched simultaneous invasions of Yugoslavia and Greece on April 6, 1941. Both countries fell within weeks, with Yugoslavia surrendering on April 17 and Greece on April 30.",
+      "id": "Jerman, Italia, Hungaria, dan Bulgaria melancarkan invasi serentak ke Yugoslavia dan Yunani pada 6 April 1941. Kedua negara jatuh dalam beberapa minggu, dengan Yugoslavia menyerah pada 17 April dan Yunani pada 30 April."
+    },
+    "metadata": {
+      "commander": "Field Marshal Wilhelm List (Germany), Gen. Alexandros Papagos (Greece)",
+      "casualty_estimate": {
+        "en": "~151,000 Yugoslav POWs; ~70,000 Greek POWs; ~5,000 Axis casualties",
+        "id": "~151.000 tawanan Yugoslavia; ~70.000 tawanan Yunani; ~5.000 korban Poros"
+      }
+    }
+  },
+  {
+    "id": "event_028",
+    "title": { "en": "Battle of Crete", "id": "Pertempuran Kreta" },
+    "date": "1941-05-20",
+    "coordinates": { "lat": 35.240117, "lng": 24.809269 },
+    "type": "airborne_operation",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "Operation Mercury (May 20–June 1, 1941) was the first large-scale airborne assault in history. Germany captured Crete despite heavy losses among its paratroopers, prompting Hitler to abandon future large airborne operations.",
+      "id": "Operasi Mercury (20 Mei–1 Juni 1941) merupakan serangan lintas udara skala besar pertama dalam sejarah. Jerman merebut Kreta meski mengalami kerugian besar di antara paratrupernya, mendorong Hitler untuk meninggalkan operasi lintas udara besar di masa depan."
+    },
+    "metadata": {
+      "commander": "Gen. Kurt Student (Germany), Gen. Bernard Freyberg (Allied)",
+      "casualty_estimate": {
+        "en": "~6,700 German casualties; ~15,000 Allied casualties; 2,000+ civilians killed",
+        "id": "~6.700 korban Jerman; ~15.000 korban Sekutu; 2.000+ warga sipil tewas"
+      }
+    }
+  },
+  {
+    "id": "event_029",
+    "title": { "en": "Lend-Lease Act", "id": "Undang-Undang Lend-Lease" },
+    "date": "1941-03-11",
+    "coordinates": { "lat": 38.897676, "lng": -77.036530 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The U.S. Lend-Lease Act signed on March 11, 1941 allowed America to supply Allied nations with war materiel without immediate payment. Over $50 billion in aid was eventually supplied, sustaining Britain, the USSR, and other Allies.",
+      "id": "Undang-Undang Lend-Lease AS yang ditandatangani pada 11 Maret 1941 memungkinkan Amerika memasok negara-negara Sekutu dengan perlengkapan perang tanpa pembayaran langsung. Bantuan senilai lebih dari $50 miliar akhirnya diberikan, menopang Inggris, Uni Soviet, dan Sekutu lainnya."
+    },
+    "metadata": {
+      "commander": "President Franklin D. Roosevelt (USA)",
+      "casualty_estimate": {
+        "en": "No casualties — $50.1 billion in total aid (equiv. ~$800 billion today)",
+        "id": "Tidak ada korban — total bantuan $50,1 miliar (setara ~$800 miliar hari ini)"
+      }
+    }
+  },
+  {
+    "id": "event_030",
+    "title": { "en": "Fall of Singapore", "id": "Jatuhnya Singapura" },
+    "date": "1942-02-15",
+    "coordinates": { "lat": 1.290270, "lng": 103.851959 },
+    "type": "siege",
+    "side": "axis",
+    "importance": 9,
+    "description": {
+      "en": "Singapore fell to Japanese forces on February 15, 1942, in what Churchill called 'the worst disaster and largest capitulation in British history.' Over 80,000 Allied troops were captured in the largest surrender of British-led forces ever.",
+      "id": "Singapura jatuh ke tangan pasukan Jepang pada 15 Februari 1942, dalam apa yang disebut Churchill sebagai 'bencana terburuk dan kapitulasi terbesar dalam sejarah Inggris.' Lebih dari 80.000 tentara Sekutu ditangkap dalam penyerahan terbesar pasukan pimpinan Inggris sepanjang sejarah."
+    },
+    "metadata": {
+      "commander": "Lt. Gen. Tomoyuki Yamashita (Japan), Lt. Gen. Arthur Percival (British)",
+      "casualty_estimate": {
+        "en": "~80,000 Allied troops captured; ~9,500 Allied killed or wounded; ~9,800 Japanese casualties",
+        "id": "~80.000 tentara Sekutu ditangkap; ~9.500 Sekutu tewas atau terluka; ~9.800 korban Jepang"
+      }
+    }
+  },
+  {
+    "id": "event_031",
+    "title": { "en": "Doolittle Raid on Tokyo", "id": "Serangan Doolittle ke Tokyo" },
+    "date": "1942-04-18",
+    "coordinates": { "lat": 35.689487, "lng": 139.691711 },
+    "type": "air_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "On April 18, 1942, sixteen B-25 bombers led by Lt. Col. Jimmy Doolittle launched from USS Hornet to bomb Tokyo and other Japanese cities. The raid caused minimal damage but devastated Japanese morale and proved Japan's home islands were vulnerable.",
+      "id": "Pada 18 April 1942, enam belas pembom B-25 dipimpin oleh Letkol Jimmy Doolittle diluncurkan dari USS Hornet untuk mengebom Tokyo dan kota-kota Jepang lainnya. Penggerebekan itu menyebabkan kerusakan minimal tetapi menghancurkan moral Jepang dan membuktikan bahwa pulau-pulau utama Jepang rentan."
+    },
+    "metadata": {
+      "commander": "Lt. Col. James H. Doolittle (USAAF)",
+      "casualty_estimate": {
+        "en": "3 US airmen killed; 8 captured (3 executed); minimal Japanese casualties",
+        "id": "3 penerbang AS tewas; 8 ditangkap (3 dieksekusi); korban Jepang minimal"
+      }
+    }
+  },
+  {
+    "id": "event_032",
+    "title": { "en": "Bataan Death March", "id": "Mars Kematian Bataan" },
+    "date": "1942-04-09",
+    "coordinates": { "lat": 14.650000, "lng": 120.500000 },
+    "type": "land_battle",
+    "side": "axis",
+    "importance": 8,
+    "description": {
+      "en": "After the fall of Bataan on April 9, 1942, approximately 76,000 Filipino and American POWs were forced to march 65 miles to prison camps under brutal conditions. Thousands died from exhaustion, disease, and Japanese brutality.",
+      "id": "Setelah jatuhnya Bataan pada 9 April 1942, sekitar 76.000 tawanan Filipina dan Amerika dipaksa berbaris sejauh 105 km ke kamp tawanan dalam kondisi brutal. Ribuan orang meninggal karena kelelahan, penyakit, dan kebrutalan Jepang."
+    },
+    "metadata": {
+      "commander": "Lt. Gen. Masaharu Homma (Japan), Maj. Gen. Edward King (USA)",
+      "casualty_estimate": {
+        "en": "~5,000–10,000 Filipino deaths; ~600–650 American deaths during the march",
+        "id": "~5.000–10.000 kematian Filipina; ~600–650 kematian Amerika selama mars"
+      }
+    }
+  },
+  {
+    "id": "event_033",
+    "title": { "en": "Battle of the Coral Sea", "id": "Pertempuran Laut Karang" },
+    "date": "1942-05-04",
+    "coordinates": { "lat": -15.000000, "lng": 154.000000 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Battle of the Coral Sea (May 4–8, 1942) was the first naval battle in history fought entirely by aircraft carriers, with no surface ships firing on each other. It halted Japan's southward expansion toward Australia for the first time.",
+      "id": "Pertempuran Laut Karang (4–8 Mei 1942) merupakan pertempuran angkatan laut pertama dalam sejarah yang sepenuhnya dilakukan oleh kapal induk, tanpa kapal permukaan yang saling menembak. Pertempuran ini menghentikan ekspansi Jepang ke selatan menuju Australia untuk pertama kalinya."
+    },
+    "metadata": {
+      "commander": "Adm. Frank Fletcher (USA), Vice Adm. Shigeyoshi Inoue (Japan)",
+      "casualty_estimate": {
+        "en": "1 US carrier sunk (Lexington); 1 Japanese carrier sunk (Shōhō); ~656 US killed; ~966 Japanese killed",
+        "id": "1 kapal induk AS tenggelam (Lexington); 1 kapal induk Jepang tenggelam (Shōhō); ~656 AS tewas; ~966 Jepang tewas"
+      }
+    }
+  },
+  {
+    "id": "event_034",
+    "title": { "en": "Wannsee Conference", "id": "Konferensi Wannsee" },
+    "date": "1942-01-20",
+    "coordinates": { "lat": 52.433071, "lng": 13.164368 },
+    "type": "treaty",
+    "side": "axis",
+    "importance": 9,
+    "description": {
+      "en": "On January 20, 1942, senior Nazi officials met at Wannsee, Berlin to coordinate the 'Final Solution to the Jewish Question' — the systematic genocide of all Jews in Europe. This conference formalized the Holocaust.",
+      "id": "Pada 20 Januari 1942, pejabat senior Nazi bertemu di Wannsee, Berlin untuk mengoordinasikan 'Solusi Akhir Masalah Yahudi' — genosida sistematis terhadap semua orang Yahudi di Eropa. Konferensi ini memformalkan Holocaust."
+    },
+    "metadata": {
+      "commander": "SS-Obergruppenführer Reinhard Heydrich (host), Adolf Eichmann (secretary)",
+      "casualty_estimate": {
+        "en": "Holocaust total: ~6 million Jews murdered; ~11 million total victims",
+        "id": "Total Holocaust: ~6 juta orang Yahudi dibunuh; ~11 juta korban total"
+      }
+    }
+  },
+  {
+    "id": "event_035",
+    "title": { "en": "Dieppe Raid", "id": "Serangan Dieppe" },
+    "date": "1942-08-19",
+    "coordinates": { "lat": 49.921563, "lng": 1.078290 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 6,
+    "description": {
+      "en": "Operation Jubilee on August 19, 1942 was a large-scale Allied amphibious raid on the French port of Dieppe. The assault was a disaster; over half the force was killed, wounded, or captured. The lessons learned directly shaped D-Day planning.",
+      "id": "Operasi Jubilee pada 19 Agustus 1942 merupakan serangan amfibi Sekutu skala besar di pelabuhan Prancis Dieppe. Serangan itu merupakan bencana; lebih dari setengah pasukan tewas, terluka, atau ditangkap. Pelajaran yang dipetik secara langsung membentuk perencanaan Hari-D."
+    },
+    "metadata": {
+      "commander": "Maj. Gen. John Hamilton Roberts (Allied), Col. Hermann Bartelt (Germany)",
+      "casualty_estimate": {
+        "en": "~3,600 Allied casualties out of 6,086 who landed; 106 aircraft lost",
+        "id": "~3.600 korban Sekutu dari 6.086 yang mendarat; 106 pesawat hilang"
+      }
+    }
+  },
+  {
+    "id": "event_036",
+    "title": { "en": "Operation Torch — Allied Invasion of North Africa", "id": "Operasi Torch — Invasi Sekutu ke Afrika Utara" },
+    "date": "1942-11-08",
+    "coordinates": { "lat": 36.737232, "lng": 3.086472 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "Operation Torch on November 8, 1942 was the Allied invasion of French North Africa (Morocco and Algeria). Combined with Montgomery's victory at El Alamein, it trapped Axis forces in Tunisia and opened the Mediterranean to Allied shipping.",
+      "id": "Operasi Torch pada 8 November 1942 merupakan invasi Sekutu ke Afrika Utara Prancis (Maroko dan Aljazair). Bersama kemenangan Montgomery di El Alamein, operasi ini menjebak pasukan Poros di Tunisia dan membuka Mediterania untuk pengiriman Sekutu."
+    },
+    "metadata": {
+      "commander": "Gen. Dwight D. Eisenhower (Allied Supreme Commander)",
+      "casualty_estimate": {
+        "en": "~1,800 Allied casualties; ~1,346 French Vichy casualties",
+        "id": "~1.800 korban Sekutu; ~1.346 korban Prancis Vichy"
+      }
+    }
+  },
+  {
+    "id": "event_037",
+    "title": { "en": "Battle of Kasserine Pass", "id": "Pertempuran Celah Kasserine" },
+    "date": "1943-02-19",
+    "coordinates": { "lat": 35.142361, "lng": 8.824697 },
+    "type": "land_battle",
+    "side": "axis",
+    "importance": 6,
+    "description": {
+      "en": "At Kasserine Pass, Tunisia in February 1943, Rommel's forces inflicted the first major U.S. Army defeat of the war, exposing serious American tactical and leadership weaknesses. The defeat led to the appointment of Gen. George Patton.",
+      "id": "Di Celah Kasserine, Tunisia pada Februari 1943, pasukan Rommel menimbulkan kekalahan besar pertama Angkatan Darat AS dalam perang ini, mengungkap kelemahan taktis dan kepemimpinan Amerika yang serius. Kekalahan itu menyebabkan penunjukan Jenderal George Patton."
+    },
+    "metadata": {
+      "commander": "Field Marshal Erwin Rommel (Axis), Maj. Gen. Lloyd Fredendall (USA)",
+      "casualty_estimate": {
+        "en": "~6,500 US casualties; ~1,000 German casualties",
+        "id": "~6.500 korban AS; ~1.000 korban Jerman"
+      }
+    }
+  },
+  {
+    "id": "event_038",
+    "title": { "en": "Operation Mincemeat", "id": "Operasi Mincemeat" },
+    "date": "1943-04-30",
+    "coordinates": { "lat": 37.260000, "lng": -6.940000 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Operation Mincemeat was a British deception operation in which a corpse dressed as a Royal Marines officer was floated off the coast of Spain carrying fake plans for an Allied invasion of Sardinia and Greece. Germany repositioned forces away from Sicily, which was the real target.",
+      "id": "Operasi Mincemeat adalah operasi penipuan Inggris di mana jenazah berpakaian perwira Royal Marines dihanyutkan di lepas pantai Spanyol membawa rencana palsu untuk invasi Sekutu ke Sardinia dan Yunani. Jerman memindahkan pasukan dari Sisilia, yang merupakan target sebenarnya."
+    },
+    "metadata": {
+      "commander": "Lt. Cmdr. Ewen Montagu (MI5/Royal Navy, architect)",
+      "casualty_estimate": {
+        "en": "No direct casualties — strategic deception reduced Allied casualties at Sicily significantly",
+        "id": "Tidak ada korban langsung — penipuan strategis secara signifikan mengurangi korban Sekutu di Sisilia"
+      }
+    }
+  },
+  {
+    "id": "event_039",
+    "title": { "en": "Axis Surrender in North Africa", "id": "Penyerahan Poros di Afrika Utara" },
+    "date": "1943-05-13",
+    "coordinates": { "lat": 36.818968, "lng": 10.165984 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "On May 13, 1943, remaining Axis forces in Tunisia surrendered, ending the North African campaign. Over 250,000 Axis soldiers were captured — a blow comparable to Stalingrad — and opened the path for the Allied invasion of Italy.",
+      "id": "Pada 13 Mei 1943, sisa pasukan Poros di Tunisia menyerah, mengakhiri kampanye Afrika Utara. Lebih dari 250.000 tentara Poros ditangkap — pukulan yang sebanding dengan Stalingrad — dan membuka jalan bagi invasi Sekutu ke Italia."
+    },
+    "metadata": {
+      "commander": "Gen. Harold Alexander (Allied), Gen. Hans-Jürgen von Arnim (Axis, surrender)",
+      "casualty_estimate": {
+        "en": "~250,000 Axis POWs; total North Africa campaign: ~620,000 Axis casualties",
+        "id": "~250.000 tawanan Poros; total kampanye Afrika Utara: ~620.000 korban Poros"
+      }
+    }
+  },
+  {
+    "id": "event_040",
+    "title": { "en": "Dam Busters Raid — Operation Chastise", "id": "Penggerebekan Bendungan — Operasi Chastise" },
+    "date": "1943-05-16",
+    "coordinates": { "lat": 51.493820, "lng": 8.062310 },
+    "type": "air_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "On the night of May 16–17, 1943, RAF 617 Squadron used specially designed 'bouncing bombs' to breach the Möhne and Eder dams in Germany, causing catastrophic flooding. The raid became one of the most famous precision-bombing operations of the war.",
+      "id": "Pada malam 16–17 Mei 1943, Skuadron 617 RAF menggunakan 'bom memantul' yang dirancang khusus untuk meledakkan Bendungan Möhne dan Eder di Jerman, menyebabkan banjir dahsyat. Penggerebekan ini menjadi salah satu operasi pengeboman presisi paling terkenal dalam perang."
+    },
+    "metadata": {
+      "commander": "Wing Cmdr. Guy Gibson (617 Sqn, RAF)",
+      "casualty_estimate": {
+        "en": "8 of 19 RAF aircraft lost; 53 aircrew killed; ~1,600 German and civilian deaths from flooding",
+        "id": "8 dari 19 pesawat RAF hilang; 53 awak udara tewas; ~1.600 kematian Jerman dan sipil akibat banjir"
+      }
+    }
+  },
+  {
+    "id": "event_041",
+    "title": { "en": "Operation Husky — Invasion of Sicily", "id": "Operasi Husky — Invasi ke Sisilia" },
+    "date": "1943-07-09",
+    "coordinates": { "lat": 37.500000, "lng": 14.000000 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Allied invasion of Sicily beginning July 9–10, 1943 was the largest amphibious operation of the war to that point. Sicily was captured in 38 days, directly leading to Mussolini's removal from power and Italy's exit from the war.",
+      "id": "Invasi Sekutu ke Sisilia yang dimulai pada 9–10 Juli 1943 merupakan operasi amfibi terbesar dalam perang hingga saat itu. Sisilia direbut dalam 38 hari, yang secara langsung menyebabkan penggulingan Mussolini dari kekuasaan dan keluarnya Italia dari perang."
+    },
+    "metadata": {
+      "commander": "Gen. Dwight D. Eisenhower (Allied), Field Marshal Albert Kesselring (Axis)",
+      "casualty_estimate": {
+        "en": "~22,800 Allied casualties; ~29,000 Axis casualties; ~140,000 Axis POWs",
+        "id": "~22.800 korban Sekutu; ~29.000 korban Poros; ~140.000 tawanan Poros"
+      }
+    }
+  },
+  {
+    "id": "event_042",
+    "title": { "en": "Italian Armistice", "id": "Gencatan Senjata Italia" },
+    "date": "1943-09-08",
+    "coordinates": { "lat": 37.162693, "lng": 15.142049 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "Italy announced an armistice with the Allied forces on September 8, 1943. Germany immediately disarmed Italian troops and occupied northern and central Italy, while Allied forces landed on the Italian mainland. Italy switched sides and declared war on Germany in October.",
+      "id": "Italia mengumumkan gencatan senjata dengan pasukan Sekutu pada 8 September 1943. Jerman segera melucuti senjata tentara Italia dan menduduki Italia bagian utara dan tengah, sementara pasukan Sekutu mendarat di daratan Italia. Italia berganti kubu dan menyatakan perang terhadap Jerman pada Oktober."
+    },
+    "metadata": {
+      "commander": "Marshal Pietro Badoglio (Italy, signatory), Gen. Walter Bedell Smith (Allied, signatory)",
+      "casualty_estimate": {
+        "en": "~600,000 Italian soldiers disarmed and interned by Germany; thousands killed resisting",
+        "id": "~600.000 tentara Italia dilucuti dan diinternir oleh Jerman; ribuan tewas melawan"
+      }
+    }
+  },
+  {
+    "id": "event_043",
+    "title": { "en": "Tehran Conference", "id": "Konferensi Teheran" },
+    "date": "1943-11-28",
+    "coordinates": { "lat": 35.693042, "lng": 51.424028 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Tehran Conference (November 28 – December 1, 1943) was the first meeting of the 'Big Three' — Roosevelt, Churchill, and Stalin. They agreed to open a second front in Western Europe (D-Day) and laid the foundation for post-war international order.",
+      "id": "Konferensi Teheran (28 November – 1 Desember 1943) merupakan pertemuan pertama 'Tiga Besar' — Roosevelt, Churchill, dan Stalin. Mereka sepakat untuk membuka front kedua di Eropa Barat (Hari-D) dan meletakkan dasar untuk tatanan internasional pascaperang."
+    },
+    "metadata": {
+      "commander": "Winston Churchill (UK), Franklin D. Roosevelt (USA), Joseph Stalin (USSR)",
+      "casualty_estimate": {
+        "en": "No casualties — shaped the Allied strategy for the final two years of war",
+        "id": "Tidak ada korban — membentuk strategi Sekutu untuk dua tahun terakhir perang"
+      }
+    }
+  },
+  {
+    "id": "event_044",
+    "title": { "en": "Battle of Monte Cassino", "id": "Pertempuran Monte Cassino" },
+    "date": "1944-01-17",
+    "coordinates": { "lat": 41.490700, "lng": 13.813890 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Four brutal Allied offensives (January–May 1944) to break through the German Winter Line at Monte Cassino, Italy. The famous hilltop Benedictine abbey was destroyed by Allied bombing. The Gustav Line was finally breached on May 18, 1944.",
+      "id": "Empat serangan Sekutu yang brutal (Januari–Mei 1944) untuk menerobos Garis Musim Dingin Jerman di Monte Cassino, Italia. Biara Benediktus di atas bukit yang terkenal dihancurkan oleh pengeboman Sekutu. Garis Gustav akhirnya berhasil diterobos pada 18 Mei 1944."
+    },
+    "metadata": {
+      "commander": "Gen. Harold Alexander (Allied), Gen. Fridolin von Senger (Germany)",
+      "casualty_estimate": {
+        "en": "~55,000 Allied casualties; ~20,000 German casualties across all four battles",
+        "id": "~55.000 korban Sekutu; ~20.000 korban Jerman dalam keempat pertempuran"
+      }
+    }
+  },
+  {
+    "id": "event_045",
+    "title": { "en": "Battle of Anzio", "id": "Pertempuran Anzio" },
+    "date": "1944-01-22",
+    "coordinates": { "lat": 41.447480, "lng": 12.628430 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Operation Shingle (January 22, 1944) landed Allied forces at Anzio to outflank the German Winter Line. However, the beachhead became a four-month stalemate due to hesitant Allied advances, until a breakout in late May 1944.",
+      "id": "Operasi Shingle (22 Januari 1944) mendaratkan pasukan Sekutu di Anzio untuk mengepung Garis Musim Dingin Jerman. Namun, jembatan kepala menjadi kebuntuan empat bulan karena kemajuan Sekutu yang ragu-ragu, hingga terobosan pada akhir Mei 1944."
+    },
+    "metadata": {
+      "commander": "Maj. Gen. John P. Lucas (USA), Gen. Eberhard von Mackensen (Germany)",
+      "casualty_estimate": {
+        "en": "~43,000 Allied casualties; ~40,000 German casualties",
+        "id": "~43.000 korban Sekutu; ~40.000 korban Jerman"
+      }
+    }
+  },
+  {
+    "id": "event_046",
+    "title": { "en": "Liberation of Rome", "id": "Pembebasan Roma" },
+    "date": "1944-06-04",
+    "coordinates": { "lat": 41.902916, "lng": 12.496365 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Allied forces entered Rome on June 4, 1944, making it the first Axis capital to be liberated. The event was overshadowed just two days later by D-Day. Germany had declared Rome an open city, sparing it from urban combat.",
+      "id": "Pasukan Sekutu memasuki Roma pada 4 Juni 1944, menjadikannya ibu kota Poros pertama yang dibebaskan. Peristiwa ini dibayangi hanya dua hari kemudian oleh Hari-D. Jerman telah menyatakan Roma sebagai kota terbuka, menyelamatkannya dari pertempuran perkotaan."
+    },
+    "metadata": {
+      "commander": "Gen. Mark Clark (USA/5th Army)",
+      "casualty_estimate": {
+        "en": "Minimal casualties due to open city status; ~2,000 American casualties in final push",
+        "id": "Korban minimal karena status kota terbuka; ~2.000 korban Amerika dalam serangan akhir"
+      }
+    }
+  },
+  {
+    "id": "event_047",
+    "title": { "en": "Operation Bagration — Soviet Summer Offensive", "id": "Operasi Bagration — Serangan Musim Panas Soviet" },
+    "date": "1944-06-23",
+    "coordinates": { "lat": 53.902472, "lng": 27.561823 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "Operation Bagration (June 23 – August 19, 1944) was the largest Soviet offensive of the war, destroying Germany's Army Group Centre with the loss of 28 divisions. It was one of the most decisive military operations in history and liberated Belarus.",
+      "id": "Operasi Bagration (23 Juni – 19 Agustus 1944) merupakan serangan Soviet terbesar dalam perang, menghancurkan Grup Tentara Pusat Jerman dengan kehilangan 28 divisi. Ini adalah salah satu operasi militer paling menentukan dalam sejarah dan membebaskan Belarus."
+    },
+    "metadata": {
+      "commander": "Marshal Georgy Zhukov & Aleksandr Vasilevsky (Soviet), Field Marshal Ernst Busch (Germany)",
+      "casualty_estimate": {
+        "en": "~180,000 Soviet killed; ~450,000+ German casualties; ~150,000 Germans captured",
+        "id": "~180.000 Soviet tewas; ~450.000+ korban Jerman; ~150.000 Jerman ditangkap"
+      }
+    }
+  },
+  {
+    "id": "event_048",
+    "title": { "en": "Battle of the Philippine Sea", "id": "Pertempuran Laut Filipina" },
+    "date": "1944-06-19",
+    "coordinates": { "lat": 13.000000, "lng": 134.000000 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Battle of the Philippine Sea (June 19–20, 1944), nicknamed 'The Great Marianas Turkey Shoot,' was the largest carrier battle in history. The U.S. Navy destroyed 3 Japanese carriers and ~600 aircraft, effectively ending Japan's carrier aviation capability.",
+      "id": "Pertempuran Laut Filipina (19–20 Juni 1944), dijuluki 'The Great Marianas Turkey Shoot,' merupakan pertempuran kapal induk terbesar dalam sejarah. Angkatan Laut AS menghancurkan 3 kapal induk Jepang dan ~600 pesawat, secara efektif mengakhiri kemampuan penerbangan kapal induk Jepang."
+    },
+    "metadata": {
+      "commander": "Adm. Raymond Spruance (USA), Vice Adm. Jisaburō Ozawa (Japan)",
+      "casualty_estimate": {
+        "en": "~109 US aircraft lost; ~600 Japanese aircraft lost; 3 Japanese carriers sunk",
+        "id": "~109 pesawat AS hilang; ~600 pesawat Jepang hilang; 3 kapal induk Jepang tenggelam"
+      }
+    }
+  },
+  {
+    "id": "event_049",
+    "title": { "en": "July 20 Plot — Assassination Attempt on Hitler", "id": "Rencana 20 Juli — Percobaan Pembunuhan Hitler" },
+    "date": "1944-07-20",
+    "coordinates": { "lat": 54.082776, "lng": 21.498570 },
+    "type": "land_battle",
+    "side": "axis",
+    "importance": 8,
+    "description": {
+      "en": "On July 20, 1944, German Army officer Claus von Stauffenberg detonated a briefcase bomb at Hitler's Wolf's Lair headquarters. Hitler survived with minor injuries. Over 5,000 people were arrested and nearly 200 executed in the subsequent purge, including Rommel.",
+      "id": "Pada 20 Juli 1944, perwira Angkatan Darat Jerman Claus von Stauffenberg meledakkan bom koper di markas Sarang Serigala Hitler. Hitler selamat dengan cedera ringan. Lebih dari 5.000 orang ditangkap dan hampir 200 dieksekusi dalam pembersihan berikutnya, termasuk Rommel."
+    },
+    "metadata": {
+      "commander": "Col. Claus von Stauffenberg (conspirator, executed)",
+      "casualty_estimate": {
+        "en": "4 killed in the explosion; ~4,980 arrested; ~89–200 executed after show trials",
+        "id": "4 tewas dalam ledakan; ~4.980 ditangkap; ~89–200 dieksekusi setelah pengadilan sandiwara"
+      }
+    }
+  },
+  {
+    "id": "event_050",
+    "title": { "en": "Warsaw Uprising", "id": "Pemberontakan Warsawa" },
+    "date": "1944-08-01",
+    "coordinates": { "lat": 52.229676, "lng": 21.012229 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Warsaw Uprising (August 1 – October 2, 1944) was a Polish Home Army rebellion to liberate Warsaw before Soviet arrival. Germany crushed the uprising; Stalin halted Soviet forces nearby. Warsaw was systematically destroyed, and ~200,000 Poles were killed.",
+      "id": "Pemberontakan Warsawa (1 Agustus – 2 Oktober 1944) merupakan pemberontakan Tentara Dalam Negeri Polandia untuk membebaskan Warsawa sebelum kedatangan Soviet. Jerman menumpas pemberontakan; Stalin menghentikan pasukan Soviet di dekatnya. Warsawa dihancurkan secara sistematis, dan ~200.000 orang Polandia tewas."
+    },
+    "metadata": {
+      "commander": "Gen. Tadeusz Bór-Komorowski (Polish Home Army), SS-Obergruppenführer Erich von dem Bach (Germany)",
+      "casualty_estimate": {
+        "en": "~200,000 Polish civilians and fighters killed; 700,000 expelled; Warsaw 85% destroyed",
+        "id": "~200.000 warga sipil dan pejuang Polandia tewas; 700.000 diusir; Warsawa 85% hancur"
+      }
+    }
+  },
+  {
+    "id": "event_051",
+    "title": { "en": "Liberation of Paris", "id": "Pembebasan Paris" },
+    "date": "1944-08-25",
+    "coordinates": { "lat": 48.856613, "lng": 2.352222 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "Paris rose in insurrection on August 19, 1944, and French and Allied forces entered the city on August 25. German military governor Dietrich von Choltitz defied Hitler's orders to destroy Paris and surrendered the city intact.",
+      "id": "Paris bangkit dalam pemberontakan pada 19 Agustus 1944, dan pasukan Prancis dan Sekutu memasuki kota pada 25 Agustus. Gubernur militer Jerman Dietrich von Choltitz menentang perintah Hitler untuk menghancurkan Paris dan menyerahkan kota dalam keadaan utuh."
+    },
+    "metadata": {
+      "commander": "Gen. Philippe Leclerc (French 2nd Armored), Gen. Dietrich von Choltitz (Germany, surrender)",
+      "casualty_estimate": {
+        "en": "~3,200 French partisans killed; ~3,200 German casualties; city of Paris spared",
+        "id": "~3.200 partisan Prancis tewas; ~3.200 korban Jerman; kota Paris selamat"
+      }
+    }
+  },
+  {
+    "id": "event_052",
+    "title": { "en": "Battle of Leyte Gulf", "id": "Pertempuran Teluk Leyte" },
+    "date": "1944-10-23",
+    "coordinates": { "lat": 10.564505, "lng": 125.088580 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "The Battle of Leyte Gulf (October 23–26, 1944) was the largest naval battle in history by number of ships involved. The U.S. victory destroyed what remained of Japan's surface fleet and saw the first organized Kamikaze attacks.",
+      "id": "Pertempuran Teluk Leyte (23–26 Oktober 1944) merupakan pertempuran angkatan laut terbesar dalam sejarah berdasarkan jumlah kapal yang terlibat. Kemenangan AS menghancurkan sisa armada permukaan Jepang dan menyaksikan serangan Kamikaze terorganisir pertama."
+    },
+    "metadata": {
+      "commander": "Adm. William Halsey & Thomas Kinkaid (USA), Adm. Soemu Toyoda (Japan)",
+      "casualty_estimate": {
+        "en": "~3,000 US killed; ~12,500 Japanese killed; Japan lost 4 carriers, 3 battleships, 10 cruisers",
+        "id": "~3.000 AS tewas; ~12.500 Jepang tewas; Jepang kehilangan 4 kapal induk, 3 kapal perang, 10 kapal penjelajah"
+      }
+    }
+  },
+  {
+    "id": "event_053",
+    "title": { "en": "First Kamikaze Attacks", "id": "Serangan Kamikaze Pertama" },
+    "date": "1944-10-25",
+    "coordinates": { "lat": 11.000000, "lng": 126.000000 },
+    "type": "naval_battle",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "The first organized Kamikaze ('Divine Wind') suicide aircraft attacks were carried out on October 25, 1944, during the Battle of Leyte Gulf. Over the course of the war, Kamikaze attacks sank 34 US ships and damaged hundreds more, killing nearly 5,000 American sailors.",
+      "id": "Serangan pesawat bunuh diri Kamikaze ('Angin Ilahi') terorganisir pertama dilakukan pada 25 Oktober 1944, selama Pertempuran Teluk Leyte. Sepanjang perang, serangan Kamikaze menenggelamkan 34 kapal AS dan merusak ratusan lainnya, menewaskan hampir 5.000 pelaut Amerika."
+    },
+    "metadata": {
+      "commander": "Vice Adm. Takijiro Onishi (Japan, founder of Kamikaze units)",
+      "casualty_estimate": {
+        "en": "34 US ships sunk; ~368 damaged; ~4,900 US sailors killed by Kamikaze attacks overall",
+        "id": "34 kapal AS tenggelam; ~368 rusak; ~4.900 pelaut AS tewas akibat serangan Kamikaze secara keseluruhan"
+      }
+    }
+  },
+  {
+    "id": "event_054",
+    "title": { "en": "Siege of Budapest", "id": "Pengepungan Budapest" },
+    "date": "1944-10-29",
+    "coordinates": { "lat": 47.497912, "lng": 19.040235 },
+    "type": "siege",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "The siege of Budapest (October 29, 1944 – February 13, 1945) was a prolonged Soviet encirclement of the Hungarian capital. German and Hungarian defenders fought street-by-street; the city's fall sealed the fate of Nazi Germany's last major ally.",
+      "id": "Pengepungan Budapest (29 Oktober 1944 – 13 Februari 1945) merupakan kepungan Soviet yang berkepanjangan atas ibu kota Hongaria. Pembela Jerman dan Hongaria bertempur dari jalan ke jalan; jatuhnya kota ini menentukan nasib sekutu besar terakhir Jerman Nazi."
+    },
+    "metadata": {
+      "commander": "Marshal Rodion Malinovsky (Soviet), SS-Obergruppenführer Karl Pfeffer-Wildenbruch (Axis)",
+      "casualty_estimate": {
+        "en": "~80,000 Soviet casualties; ~40,000 Axis casualties; ~38,000 civilian deaths",
+        "id": "~80.000 korban Soviet; ~40.000 korban Poros; ~38.000 kematian warga sipil"
+      }
+    }
+  },
+  {
+    "id": "event_055",
+    "title": { "en": "Yalta Conference", "id": "Konferensi Yalta" },
+    "date": "1945-02-04",
+    "coordinates": { "lat": 44.495701, "lng": 34.161980 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "The Yalta Conference (February 4–11, 1945) was the wartime meeting of Roosevelt, Churchill, and Stalin in Crimea. It shaped the post-war world order, deciding the division of Germany, the creation of the United Nations, and Soviet entry into the Pacific war.",
+      "id": "Konferensi Yalta (4–11 Februari 1945) merupakan pertemuan perang Roosevelt, Churchill, dan Stalin di Krimea. Konferensi ini membentuk tatanan dunia pascaperang, memutuskan pembagian Jerman, pembentukan Perserikatan Bangsa-Bangsa, dan masuknya Soviet ke perang Pasifik."
+    },
+    "metadata": {
+      "commander": "Franklin D. Roosevelt (USA), Winston Churchill (UK), Joseph Stalin (USSR)",
+      "casualty_estimate": {
+        "en": "No casualties — shaped the post-war world order and Cold War division",
+        "id": "Tidak ada korban — membentuk tatanan dunia pascaperang dan pembagian Perang Dingin"
+      }
+    }
+  },
+  {
+    "id": "event_056",
+    "title": { "en": "Capture of Remagen Bridge", "id": "Perebuatan Jembatan Remagen" },
+    "date": "1945-03-07",
+    "coordinates": { "lat": 50.576309, "lng": 7.222437 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "On March 7, 1945, U.S. troops of the 9th Armored Division captured the Ludendorff Bridge at Remagen intact before Germans could destroy it. This unexpected crossing established the first Allied bridgehead east of the Rhine, accelerating the end of the war.",
+      "id": "Pada 7 Maret 1945, pasukan AS dari Divisi Lapis Baja ke-9 merebut Jembatan Ludendorff di Remagen dalam keadaan utuh sebelum Jerman sempat menghancurkannya. Penyeberangan tak terduga ini mendirikan jembatan kepala Sekutu pertama di sebelah timur Sungai Rhine, mempercepat berakhirnya perang."
+    },
+    "metadata": {
+      "commander": "Lt. Karl Timmermann (USA, leading element), Gen. Hasso von Manteuffel (Germany)",
+      "casualty_estimate": {
+        "en": "~500 US casualties in securing the bridgehead; bridge collapsed March 17, 1945",
+        "id": "~500 korban AS dalam mengamankan jembatan kepala; jembatan runtuh pada 17 Maret 1945"
+      }
+    }
+  },
+  {
+    "id": "event_057",
+    "title": { "en": "Battle of Okinawa", "id": "Pertempuran Okinawa" },
+    "date": "1945-04-01",
+    "coordinates": { "lat": 26.361937, "lng": 127.800820 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "Operation Iceberg (April 1 – June 22, 1945) was the largest amphibious assault in the Pacific. Ferocious Japanese resistance, mass Kamikaze attacks, and mass civilian suicides made Okinawa the bloodiest Pacific battle, reinforcing the decision to use atomic bombs.",
+      "id": "Operasi Iceberg (1 April – 22 Juni 1945) merupakan serangan amfibi terbesar di Pasifik. Perlawanan Jepang yang dahsyat, serangan Kamikaze massal, dan bunuh diri sipil massal membuat Okinawa menjadi pertempuran Pasifik paling berdarah, memperkuat keputusan untuk menggunakan bom atom."
+    },
+    "metadata": {
+      "commander": "Adm. Raymond Spruance (USA), Gen. Mitsuru Ushijima (Japan)",
+      "casualty_estimate": {
+        "en": "~12,500 US killed; ~110,000 Japanese killed; ~100,000–140,000 Okinawan civilians killed",
+        "id": "~12.500 AS tewas; ~110.000 Jepang tewas; ~100.000–140.000 warga sipil Okinawa tewas"
+      }
+    }
+  },
+  {
+    "id": "event_058",
+    "title": { "en": "Death of Franklin D. Roosevelt", "id": "Kematian Franklin D. Roosevelt" },
+    "date": "1945-04-12",
+    "coordinates": { "lat": 32.887560, "lng": -84.674070 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "President Franklin D. Roosevelt died of a cerebral hemorrhage on April 12, 1945, at Warm Springs, Georgia, just weeks before Germany's surrender. Harry S. Truman became president and inherited the decision to use the atomic bomb.",
+      "id": "Presiden Franklin D. Roosevelt meninggal karena pendarahan otak pada 12 April 1945, di Warm Springs, Georgia, hanya beberapa minggu sebelum penyerahan Jerman. Harry S. Truman menjadi presiden dan mewarisi keputusan untuk menggunakan bom atom."
+    },
+    "metadata": {
+      "commander": "President Franklin D. Roosevelt (USA, deceased)",
+      "casualty_estimate": {
+        "en": "1 death — the wartime leader who guided the USA through most of WWII",
+        "id": "1 kematian — pemimpin masa perang yang memandu AS sepanjang sebagian besar Perang Dunia II"
+      }
+    }
+  },
+  {
+    "id": "event_059",
+    "title": { "en": "Liberation of Concentration Camps", "id": "Pembebasan Kamp Konsentrasi" },
+    "date": "1945-04-15",
+    "coordinates": { "lat": 53.078750, "lng": 9.906320 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "Allied forces liberated Nazi concentration and extermination camps beginning in 1944 (Majdanek, July 1944) and accelerating in 1945: Auschwitz (January 27), Bergen-Belsen (April 15), and Dachau (April 29). The world witnessed the full horror of the Holocaust.",
+      "id": "Pasukan Sekutu membebaskan kamp konsentrasi dan pemusnahan Nazi mulai 1944 (Majdanek, Juli 1944) dan semakin cepat pada 1945: Auschwitz (27 Januari), Bergen-Belsen (15 April), dan Dachau (29 April). Dunia menyaksikan kengerian penuh Holocaust."
+    },
+    "metadata": {
+      "commander": "Various Allied commanders; Brig. Gen. Dwight D. Eisenhower personally visited camps",
+      "casualty_estimate": {
+        "en": "~6 million Jews and ~5 million others murdered in the Holocaust in total",
+        "id": "~6 juta orang Yahudi dan ~5 juta lainnya dibunuh dalam Holocaust secara keseluruhan"
+      }
+    }
+  },
+  {
+    "id": "event_060",
+    "title": { "en": "Death of Mussolini", "id": "Kematian Mussolini" },
+    "date": "1945-04-28",
+    "coordinates": { "lat": 46.114650, "lng": 9.274800 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Benito Mussolini was captured by Italian partisans on April 27, 1945, while attempting to flee to Switzerland. He was executed by shooting on April 28 at Giulino di Mezzegra near Lake Como. His body was hung upside down in Milan.",
+      "id": "Benito Mussolini ditangkap oleh partisan Italia pada 27 April 1945, saat mencoba melarikan diri ke Swiss. Ia dieksekusi dengan tembakan pada 28 April di Giulino di Mezzegra dekat Danau Como. Jasadnya digantung terbalik di Milan."
+    },
+    "metadata": {
+      "commander": "Luigi Longo (Italian partisan commander), Benito Mussolini (executed)",
+      "casualty_estimate": {
+        "en": "Mussolini and 15 other Fascist officials executed by partisans on the same day",
+        "id": "Mussolini dan 15 pejabat Fasis lainnya dieksekusi oleh partisan pada hari yang sama"
+      }
+    }
+  },
+  {
+    "id": "event_061",
+    "title": { "en": "Atomic Bombing of Nagasaki", "id": "Pengeboman Atom Nagasaki" },
+    "date": "1945-08-09",
+    "coordinates": { "lat": 32.750004, "lng": 129.877005 },
+    "type": "nuclear_strike",
+    "side": "allied",
+    "importance": 10,
+    "description": {
+      "en": "Three days after Hiroshima, the USA dropped a second atomic bomb ('Fat Man') on Nagasaki on August 9, 1945. An estimated 40,000 people were killed instantly. Combined with the Soviet declaration of war on Japan, this forced Japan's surrender.",
+      "id": "Tiga hari setelah Hiroshima, AS menjatuhkan bom atom kedua ('Fat Man') di Nagasaki pada 9 Agustus 1945. Diperkirakan 40.000 orang tewas seketika. Dikombinasikan dengan deklarasi perang Soviet terhadap Jepang, ini memaksa penyerahan Jepang."
+    },
+    "metadata": {
+      "commander": "Maj. Charles Sweeney (USAAF, Bockscar pilot)",
+      "casualty_estimate": {
+        "en": "~40,000 killed instantly; ~60,000–80,000 total deaths by end of 1945",
+        "id": "~40.000 tewas seketika; ~60.000–80.000 total kematian hingga akhir 1945"
+      }
+    }
+  },
+  {
+    "id": "event_062",
+    "title": { "en": "Soviet Invasion of Manchuria", "id": "Invasi Soviet ke Manchuria" },
+    "date": "1945-08-08",
+    "coordinates": { "lat": 43.793540, "lng": 126.085400 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "On August 8, 1945, the Soviet Union declared war on Japan and launched a massive invasion of Japanese-occupied Manchuria with 1.5 million troops. The Kwantung Army was destroyed in days, and the Soviet advance convinced Japanese leaders that continued resistance was hopeless.",
+      "id": "Pada 8 Agustus 1945, Uni Soviet menyatakan perang terhadap Jepang dan melancarkan invasi besar-besaran ke Manchuria yang diduduki Jepang dengan 1,5 juta tentara. Tentara Kwantung dihancurkan dalam hitungan hari, dan kemajuan Soviet meyakinkan para pemimpin Jepang bahwa perlawanan lebih lanjut tidak ada harapan."
+    },
+    "metadata": {
+      "commander": "Marshal Aleksandr Vasilevsky (Soviet), Gen. Otozō Yamada (Japan)",
+      "casualty_estimate": {
+        "en": "~8,000 Soviet killed; ~84,000 Japanese killed; ~640,000 Japanese captured",
+        "id": "~8.000 Soviet tewas; ~84.000 Jepang tewas; ~640.000 Jepang ditangkap"
+      }
+    }
+  },
+  {
+    "id": "event_063",
+    "title": { "en": "Japan's Surrender Announcement — Emperor's Radio Address", "id": "Pengumuman Penyerahan Jepang — Pidato Radio Kaisar" },
+    "date": "1945-08-15",
+    "coordinates": { "lat": 35.689487, "lng": 139.691711 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 10,
+    "description": {
+      "en": "Emperor Hirohito made an unprecedented radio broadcast on August 15, 1945 announcing Japan's acceptance of the Potsdam Declaration and surrender. It was the first time most Japanese citizens had ever heard his voice. Japan's surrender ended the deadliest conflict in history.",
+      "id": "Kaisar Hirohito melakukan siaran radio yang belum pernah ada sebelumnya pada 15 Agustus 1945, mengumumkan penerimaan Jepang atas Deklarasi Potsdam dan penyerahan diri. Ini pertama kalinya sebagian besar warga Jepang mendengar suaranya. Penyerahan Jepang mengakhiri konflik paling mematikan dalam sejarah."
+    },
+    "metadata": {
+      "commander": "Emperor Hirohito (Japan), Prime Minister Kantaro Suzuki (Japan)",
+      "casualty_estimate": {
+        "en": "End of Pacific War — total WWII dead estimated at 70–85 million people worldwide",
+        "id": "Akhir Perang Pasifik — total korban tewas Perang Dunia II diperkirakan 70–85 juta orang di seluruh dunia"
+      }
+    }
+  },
+  {
+    "id": "event_064",
+    "title": { "en": "Nuremberg Trials", "id": "Pengadilan Nuremberg" },
+    "date": "1945-11-20",
+    "coordinates": { "lat": 49.452103, "lng": 11.076960 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "The Nuremberg Trials (November 20, 1945 – October 1, 1946) were landmark international military tribunals prosecuting prominent Nazi leaders for war crimes, crimes against humanity, and crimes against peace. They established the principle of individual accountability under international law.",
+      "id": "Pengadilan Nuremberg (20 November 1945 – 1 Oktober 1946) merupakan pengadilan militer internasional bersejarah yang menuntut pemimpin Nazi terkemuka atas kejahatan perang, kejahatan terhadap kemanusiaan, dan kejahatan terhadap perdamaian. Mereka menetapkan prinsip akuntabilitas individu di bawah hukum internasional."
+    },
+    "metadata": {
+      "commander": "Justice Robert H. Jackson (USA, Chief Prosecutor); 24 defendants including Göring, Hess, Ribbentrop",
+      "casualty_estimate": {
+        "en": "12 sentenced to death (10 hanged); 7 imprisoned; 3 acquitted",
+        "id": "12 dijatuhi hukuman mati (10 digantung); 7 dipenjara; 3 dibebaskan"
+      }
+    }
+  },
+  {
+    "id": "event_065",
+    "title": { "en": "Battle of the Atlantic", "id": "Pertempuran Atlantik" },
+    "date": "1939-09-03",
+    "coordinates": { "lat": 50.000000, "lng": -30.000000 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "The Battle of the Atlantic (1939–1945) was the longest continuous military campaign of WWII. German U-boats threatened to cut Allied supply lines across the Atlantic. After immense losses on both sides, Allied anti-submarine technology and tactics prevailed.",
+      "id": "Pertempuran Atlantik (1939–1945) merupakan kampanye militer berkelanjutan terpanjang dalam Perang Dunia II. Kapal selam U-boat Jerman mengancam untuk memutus jalur pasokan Sekutu melintasi Atlantik. Setelah kerugian besar di kedua sisi, teknologi dan taktik anti-kapal selam Sekutu menang."
+    },
+    "metadata": {
+      "commander": "Adm. Karl Dönitz (Germany, U-boats), Adm. Max Horton (Royal Navy, Western Approaches)",
+      "casualty_estimate": {
+        "en": "~30,000 Allied sailors killed; 3,500+ merchant ships sunk; 783 U-boats sunk; ~30,000 German submariners killed",
+        "id": "~30.000 pelaut Sekutu tewas; 3.500+ kapal dagang tenggelam; 783 U-boat tenggelam; ~30.000 awak kapal selam Jerman tewas"
+      }
+    }
+  },
+  {
+    "id": "event_066",
+    "title": { "en": "Operation Chariot — St. Nazaire Raid", "id": "Operasi Chariot — Penggerebekan St. Nazaire" },
+    "date": "1942-03-28",
+    "coordinates": { "lat": 47.271580, "lng": -2.204750 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 6,
+    "description": {
+      "en": "Operation Chariot on March 28, 1942 was a British Commando raid on the heavily fortified French port of St. Nazaire. The destroyer HMS Campbeltown, loaded with delayed-action explosives, was rammed into the dry dock gates, destroying the only dry dock on the Atlantic coast large enough for the Tirpitz.",
+      "id": "Operasi Chariot pada 28 Maret 1942 merupakan serangan Komando Inggris di pelabuhan Prancis yang dibentengi St. Nazaire. Kapal perusak HMS Campbeltown, yang dimuat dengan bahan peledak penunda, dibenturkan ke gerbang dok kering, menghancurkan satu-satunya dok kering di pantai Atlantik yang cukup besar untuk kapal Tirpitz."
+    },
+    "metadata": {
+      "commander": "Cmdr. Robert Ryder (Royal Navy), Lt. Col. Charles Newman (Commandos)",
+      "casualty_estimate": {
+        "en": "~169 British killed; ~215 captured; dock remained out of action for the rest of the war",
+        "id": "~169 Inggris tewas; ~215 ditangkap; dok tetap tidak berfungsi sepanjang sisa perang"
+      }
+    }
+  },
+  {
+    "id": "event_067",
+    "title": { "en": "Battle of Tarawa", "id": "Pertempuran Tarawa" },
+    "date": "1943-11-20",
+    "coordinates": { "lat": 1.357692, "lng": 172.923820 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "The Battle of Tarawa (November 20–23, 1943) was the first heavily opposed US amphibious landing in the Pacific. Brutal fighting on the tiny Betio island lasted 76 hours. Shocking American casualties prompted a complete overhaul of amphibious assault doctrine.",
+      "id": "Pertempuran Tarawa (20–23 November 1943) merupakan pendaratan amfibi AS yang pertama kali mendapat perlawanan berat di Pasifik. Pertempuran brutal di pulau kecil Betio berlangsung selama 76 jam. Korban Amerika yang mengejutkan mendorong perombakan total doktrin serangan amfibi."
+    },
+    "metadata": {
+      "commander": "Maj. Gen. Julian Smith (USMC), Rear Adm. Keiji Shibazaki (Japan)",
+      "casualty_estimate": {
+        "en": "~1,000 US killed; ~2,050 wounded; nearly all 4,500 Japanese defenders killed",
+        "id": "~1.000 AS tewas; ~2.050 terluka; hampir seluruh 4.500 tentara pertahanan Jepang tewas"
+      }
+    }
+  },
+  {
+    "id": "event_068",
+    "title": { "en": "Operation Pedestal — Relief of Malta", "id": "Operasi Pedestal — Bantuan ke Malta" },
+    "date": "1942-08-10",
+    "coordinates": { "lat": 35.937496, "lng": 14.375416 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Operation Pedestal (August 1942) was a heavily contested Allied convoy mission to resupply the besieged island of Malta. Of 14 merchant ships, only 5 reached Malta, including the damaged tanker SS Ohio, whose cargo of fuel saved Malta from starvation and forced surrender.",
+      "id": "Operasi Pedestal (Agustus 1942) merupakan misi konvoi Sekutu yang sangat diperebutkan untuk memasok ulang pulau Malta yang terkepung. Dari 14 kapal dagang, hanya 5 yang mencapai Malta, termasuk kapal tanker SS Ohio yang rusak, yang muatan bahan bakarnya menyelamatkan Malta dari kelaparan dan penyerahan paksa."
+    },
+    "metadata": {
+      "commander": "Vice Adm. Edward Syfret (Royal Navy), Adm. Alberto da Zara (Italy)",
+      "casualty_estimate": {
+        "en": "9 of 14 merchant ships sunk; 1 carrier, 2 cruisers, 1 destroyer sunk; 350+ Allied sailors killed",
+        "id": "9 dari 14 kapal dagang tenggelam; 1 kapal induk, 2 kapal penjelajah, 1 perusak tenggelam; 350+ pelaut Sekutu tewas"
+      }
+    }
+  },
+  {
+    "id": "event_069",
+    "title": { "en": "Battle of Imphal and Kohima", "id": "Pertempuran Imphal dan Kohima" },
+    "date": "1944-03-08",
+    "coordinates": { "lat": 24.817352, "lng": 93.936630 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Japan's Operation U-Go (March–July 1944) was an attempt to invade India through Assam. The Battles of Imphal and Kohima resulted in Japan's worst-ever land defeat. Over 50,000 Japanese died, mainly from disease and starvation after supply lines collapsed.",
+      "id": "Operasi U-Go Jepang (Maret–Juli 1944) merupakan upaya menginvasi India melalui Assam. Pertempuran Imphal dan Kohima mengakibatkan kekalahan darat terburuk Jepang yang pernah ada. Lebih dari 50.000 tentara Jepang tewas, terutama karena penyakit dan kelaparan setelah jalur pasokan runtuh."
+    },
+    "metadata": {
+      "commander": "Gen. William Slim (British 14th Army), Lt. Gen. Renya Mutaguchi (Japan)",
+      "casualty_estimate": {
+        "en": "~12,500 British-Indian casualties; ~50,000–60,000 Japanese casualties (mostly disease)",
+        "id": "~12.500 korban Inggris-India; ~50.000–60.000 korban Jepang (sebagian besar penyakit)"
+      }
+    }
+  },
+  {
+    "id": "event_070",
+    "title": { "en": "Battle of Falaise Pocket", "id": "Pertempuran Kantong Falaise" },
+    "date": "1944-08-12",
+    "coordinates": { "lat": 48.899000, "lng": -0.190000 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "The Falaise Pocket (August 12–21, 1944) was the decisive engagement of the Normandy campaign. Allied forces nearly encircled two German Armies; although ~50,000 Germans escaped, ~10,000 were killed and ~50,000 captured, effectively destroying German forces in Normandy.",
+      "id": "Kantong Falaise (12–21 Agustus 1944) merupakan pertempuran menentukan dalam kampanye Normandia. Pasukan Sekutu hampir mengepung dua Angkatan Darat Jerman; meskipun ~50.000 Jerman berhasil kabur, ~10.000 tewas dan ~50.000 ditangkap, secara efektif menghancurkan pasukan Jerman di Normandia."
+    },
+    "metadata": {
+      "commander": "Gen. Omar Bradley (USA), Field Marshal Günther von Kluge (Germany)",
+      "casualty_estimate": {
+        "en": "~10,000 German killed; ~50,000 captured; ~5,000 Allied casualties",
+        "id": "~10.000 Jerman tewas; ~50.000 ditangkap; ~5.000 korban Sekutu"
+      }
+    }
+  },
+  {
+    "id": "event_071",
+    "title": { "en": "Operation Dragoon — Invasion of Southern France", "id": "Operasi Dragoon — Invasi Prancis Selatan" },
+    "date": "1944-08-15",
+    "coordinates": { "lat": 43.400000, "lng": 6.500000 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Operation Dragoon on August 15, 1944 landed Allied forces on the French Riviera. French and U.S. troops rapidly liberated southern France, captured the vital port of Marseille, and advanced up the Rhône Valley to link up with Allied forces from Normandy.",
+      "id": "Operasi Dragoon pada 15 Agustus 1944 mendaratkan pasukan Sekutu di Riviera Prancis. Pasukan Prancis dan AS dengan cepat membebaskan Prancis selatan, merebut pelabuhan vital Marseille, dan maju ke atas Lembah Rhône untuk bergabung dengan pasukan Sekutu dari Normandia."
+    },
+    "metadata": {
+      "commander": "Gen. Alexander Patch (USA/7th Army), Gen. Jean de Lattre de Tassigny (French 1st Army)",
+      "casualty_estimate": {
+        "en": "~13,000 Allied casualties; ~7,000 German killed; ~130,000 German captured",
+        "id": "~13.000 korban Sekutu; ~7.000 Jerman tewas; ~130.000 Jerman ditangkap"
+      }
+    }
+  },
+  {
+    "id": "event_072",
+    "title": { "en": "Sinking of the Yamato", "id": "Penenggelaman Kapal Yamato" },
+    "date": "1945-04-07",
+    "coordinates": { "lat": 30.430000, "lng": 128.040000 },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "On April 7, 1945, the Japanese superbattleship Yamato — the largest battleship ever built — was sunk by U.S. aircraft en route to Okinawa on a suicide mission with only enough fuel for a one-way trip. It symbolized the end of the battleship era.",
+      "id": "Pada 7 April 1945, kapal perang super Jepang Yamato — kapal perang terbesar yang pernah dibangun — ditenggelamkan oleh pesawat AS dalam perjalanan ke Okinawa dalam misi bunuh diri hanya dengan cukup bahan bakar untuk perjalanan satu arah. Ini melambangkan akhir era kapal perang."
+    },
+    "metadata": {
+      "commander": "Vice Adm. Seiichi Itō (Japan, Yamato); Task Force 58 (USA, attacked)",
+      "casualty_estimate": {
+        "en": "~3,055 of 3,332 Japanese crew killed; 10 US aircraft lost; 12 US airmen killed",
+        "id": "~3.055 dari 3.332 awak Jepang tewas; 10 pesawat AS hilang; 12 penerbang AS tewas"
+      }
+    }
+  },
+  {
+    "id": "event_073",
+    "title": { "en": "Operation Compass — British North Africa Offensive", "id": "Operasi Compass — Serangan Ofensif Inggris di Afrika Utara" },
+    "date": "1940-12-09",
+    "coordinates": { "lat": 31.470000, "lng": 25.960000 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 6,
+    "description": {
+      "en": "Operation Compass (December 1940 – February 1941) was the first major Allied military offensive of the war. The British Western Desert Force destroyed the Italian 10th Army, advancing 800 km and capturing 130,000 prisoners with only 36,000 troops.",
+      "id": "Operasi Compass (Desember 1940 – Februari 1941) merupakan serangan militer Sekutu besar pertama dalam perang. Pasukan Gurun Barat Inggris menghancurkan Angkatan Darat Italia ke-10, maju 800 km dan menangkap 130.000 tahanan hanya dengan 36.000 tentara."
+    },
+    "metadata": {
+      "commander": "Gen. Archibald Wavell (British), Marshal Rodolfo Graziani (Italy)",
+      "casualty_estimate": {
+        "en": "~1,900 British casualties; ~130,000 Italians captured; Italian 10th Army destroyed",
+        "id": "~1.900 korban Inggris; ~130.000 Italia ditangkap; Angkatan Darat Italia ke-10 dihancurkan"
+      }
+    }
+  },
+  {
+    "id": "event_074",
+    "title": { "en": "Atlantic Charter", "id": "Piagam Atlantik" },
+    "date": "1941-08-14",
+    "coordinates": { "lat": 47.559000, "lng": -52.714000 },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "The Atlantic Charter was a joint declaration issued on August 14, 1941 by Roosevelt and Churchill at a secret meeting aboard warships off Newfoundland. It outlined Allied war aims and post-war principles, including self-determination and free trade, laying groundwork for the United Nations.",
+      "id": "Piagam Atlantik adalah deklarasi bersama yang dikeluarkan pada 14 Agustus 1941 oleh Roosevelt dan Churchill dalam pertemuan rahasia di atas kapal perang di lepas pantai Newfoundland. Piagam tersebut menguraikan tujuan perang Sekutu dan prinsip-prinsip pascaperang, termasuk penentuan nasib sendiri dan perdagangan bebas, meletakkan dasar bagi PBB."
+    },
+    "metadata": {
+      "commander": "President Franklin D. Roosevelt (USA), Prime Minister Winston Churchill (UK)",
+      "casualty_estimate": {
+        "en": "No casualties — foundational document for United Nations and post-war world order",
+        "id": "Tidak ada korban — dokumen dasar bagi PBB dan tatanan dunia pascaperang"
+      }
+    }
+  },
+  {
+    "id": "event_075",
+    "title": { "en": "Battle of the Bulge — Siege of Bastogne", "id": "Pertempuran Tonjolan — Pengepungan Bastogne" },
+    "date": "1944-12-21",
+    "coordinates": { "lat": 50.002780, "lng": 5.716110 },
+    "type": "siege",
+    "side": "allied",
+    "importance": 8,
+    "description": {
+      "en": "During the Battle of the Bulge, German forces encircled Bastogne and demanded its surrender. Acting commander Brig. Gen. Anthony McAuliffe famously replied 'NUTS!' to the German ultimatum. The 101st Airborne held out until Patton's forces relieved them on December 26.",
+      "id": "Selama Pertempuran Tonjolan, pasukan Jerman mengepung Bastogne dan menuntut penyerahan. Komandan penjabat Brig. Jen. Anthony McAuliffe dengan terkenal menjawab 'NUTS!' terhadap ultimatum Jerman. Divisi Lintas Udara 101 bertahan hingga pasukan Patton membebaskan mereka pada 26 Desember."
+    },
+    "metadata": {
+      "commander": "Brig. Gen. Anthony McAuliffe (USA, 101st Airborne), Gen. Heinrich Freiherr von Lüttwitz (Germany)",
+      "casualty_estimate": {
+        "en": "~2,500 US killed in Bastogne defense; over 100,000 German casualties in the overall Battle of the Bulge",
+        "id": "~2.500 AS tewas dalam pertahanan Bastogne; lebih dari 100.000 korban Jerman dalam keseluruhan Pertempuran Tonjolan"
+      }
+    }
+  },
+  {
+    "id": "event_076",
+    "title": { "en": "Operation Sea Lion — Planned Invasion of Britain", "id": "Operasi Singa Laut — Rencana Invasi Inggris" },
+    "date": "1940-09-17",
+    "coordinates": { "lat": 51.100000, "lng": 1.400000 },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 7,
+    "description": {
+      "en": "Operation Sea Lion was Germany's plan to invade and occupy Britain by crossing the English Channel. The plan was postponed indefinitely on September 17, 1940 — and later abandoned — after the Luftwaffe failed to achieve air superiority during the Battle of Britain.",
+      "id": "Operasi Singa Laut adalah rencana Jerman untuk menginvasi dan menduduki Inggris dengan menyeberangi Selat Inggris. Rencana ini ditunda tanpa batas waktu pada 17 September 1940 — dan kemudian ditinggalkan — setelah Luftwaffe gagal mencapai supremasi udara selama Pertempuran Britania."
+    },
+    "metadata": {
+      "commander": "Field Marshal Walther von Brauchitsch (Germany, army planning)",
+      "casualty_estimate": {
+        "en": "Operation never launched — failure of Battle of Britain made it impossible",
+        "id": "Operasi tidak pernah diluncurkan — kegagalan Pertempuran Britania membuatnya tidak mungkin"
+      }
+    }
+  },
+  {
+    "id": "event_077",
+    "title": { "en": "Battle of Peleliu", "id": "Pertempuran Peleliu" },
+    "date": "1944-09-15",
+    "coordinates": { "lat": 7.020000, "lng": 134.240000 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 6,
+    "description": {
+      "en": "The Battle of Peleliu (September 15 – November 27, 1944) was one of the most brutal island battles in the Pacific. The Japanese employed a new defensive tactic of cave-and-tunnel warfare, requiring yard-by-yard fighting. Its strategic necessity was later questioned.",
+      "id": "Pertempuran Peleliu (15 September – 27 November 1944) merupakan salah satu pertempuran pulau paling brutal di Pasifik. Jepang menggunakan taktik pertahanan baru berupa perang gua dan terowongan, yang mengharuskan pertempuran yard demi yard. Kebutuhan strategisnya kemudian dipertanyakan."
+    },
+    "metadata": {
+      "commander": "Maj. Gen. William Rupertus (USMC), Col. Kunio Nakagawa (Japan)",
+      "casualty_estimate": {
+        "en": "~1,800 US killed; ~8,000 wounded; nearly all 11,000 Japanese defenders killed",
+        "id": "~1.800 AS tewas; ~8.000 terluka; hampir seluruh 11.000 tentara pertahanan Jepang tewas"
+      }
+    }
+  },
+  {
+    "id": "event_078",
+    "title": { "en": "Operation Rhine Crossing — Operation Plunder", "id": "Penyeberangan Sungai Rhine — Operasi Plunder" },
+    "date": "1945-03-23",
+    "coordinates": { "lat": 51.583000, "lng": 6.610000 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "Operation Plunder on March 23–25, 1945 was the main Allied assault crossing of the Rhine River. Combined with an airborne drop (Operation Varsity), it established a massive bridgehead into Germany and led to the rapid encirclement of Germany's Ruhr industrial region.",
+      "id": "Operasi Plunder pada 23–25 Maret 1945 merupakan penyerangan utama Sekutu untuk menyeberangi Sungai Rhine. Dikombinasikan dengan penerjunan lintas udara (Operasi Varsity), operasi ini mendirikan jembatan kepala besar ke Jerman dan menyebabkan pengepungan cepat kawasan industri Ruhr Jerman."
+    },
+    "metadata": {
+      "commander": "Field Marshal Bernard Montgomery (Allied 21st Army Group)",
+      "casualty_estimate": {
+        "en": "~2,000 Allied casualties crossing; opened the final advance into Germany",
+        "id": "~2.000 korban Sekutu saat penyeberangan; membuka kemajuan akhir ke Jerman"
+      }
+    }
+  },
+  {
+    "id": "event_079",
+    "title": { "en": "Liberation of Auschwitz", "id": "Pembebasan Auschwitz" },
+    "date": "1945-01-27",
+    "coordinates": { "lat": 50.033048, "lng": 19.203845 },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 9,
+    "description": {
+      "en": "Soviet forces liberated the Auschwitz-Birkenau concentration and extermination camp complex on January 27, 1945, freeing about 7,000 remaining prisoners. An estimated 1.1 million people — mainly Jews — had been murdered there. January 27 is now International Holocaust Remembrance Day.",
+      "id": "Pasukan Soviet membebaskan kompleks kamp konsentrasi dan pemusnahan Auschwitz-Birkenau pada 27 Januari 1945, membebaskan sekitar 7.000 tahanan yang tersisa. Diperkirakan 1,1 juta orang — terutama orang Yahudi — telah dibunuh di sana. 27 Januari kini menjadi Hari Peringatan Holocaust Internasional."
+    },
+    "metadata": {
+      "commander": "Gen. Pavel Rybalko (Soviet 60th Army)",
+      "casualty_estimate": {
+        "en": "~1.1 million murdered at Auschwitz; 7,000 survivors found on liberation day",
+        "id": "~1,1 juta orang dibunuh di Auschwitz; 7.000 selamat ditemukan pada hari pembebasan"
+      }
+    }
+  },
+  {
+    "id": "event_080",
+    "title": { "en": "Battle of Khalkhin Gol — Soviet–Japanese Border War", "id": "Pertempuran Khalkhin Gol — Perang Perbatasan Soviet–Jepang" },
+    "date": "1939-05-11",
+    "coordinates": { "lat": 47.630000, "lng": 118.610000 },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 7,
+    "description": {
+      "en": "The Battle of Khalkhin Gol (May–September 1939) was a decisive Soviet victory over Japan on the Mongolian-Manchurian border. Gen. Georgy Zhukov's combined-arms tactics annihilated Japanese forces and deterred Japan from attacking the Soviet Union, influencing Japan's decision to expand south into the Pacific instead.",
+      "id": "Pertempuran Khalkhin Gol (Mei–September 1939) merupakan kemenangan Soviet yang menentukan atas Jepang di perbatasan Mongolia-Manchuria. Taktik gabungan Jenderal Georgy Zhukov memusnahkan pasukan Jepang dan mencegah Jepang menyerang Uni Soviet, mempengaruhi keputusan Jepang untuk berekspansi ke selatan ke Pasifik."
+    },
+    "metadata": {
+      "commander": "Gen. Georgy Zhukov (Soviet/Mongolia), Lt. Gen. Michitarō Komatsubara (Japan)",
+      "casualty_estimate": {
+        "en": "~9,700 Soviet/Mongolian killed; ~18,000 Japanese killed",
+        "id": "~9.700 Soviet/Mongolia tewas; ~18.000 Jepang tewas"
+      }
+    }
+  }
+]

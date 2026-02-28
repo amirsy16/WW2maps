@@ -1,0 +1,42 @@
+*.log
+.DS_Store
+
+# Environment files — NEVER commit these
+.env
+.env.backup
+.env.production
+.env.local
+.env.staging
+
+# IDE / editor config
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+
+# Laravel auth credentials
+/auth.json
+
+# Dependencies (regenerated via composer/npm)
+/node_modules
+/vendor
+
+# Build artifacts
+/public/build
+/public/hot
+/public/storage
+
+# Laravel storage
+/storage/*.key
+/storage/pail
+
+# Vagrant
+Homestead.json
+Homestead.yaml
+
+# OS artifacts
+Thumbs.db

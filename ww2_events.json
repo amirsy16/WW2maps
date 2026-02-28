@@ -1,0 +1,342 @@
+[
+  {
+    "id": "event_001",
+    "title": "Invasion of Poland",
+    "date": "1939-09-01",
+    "coordinates": {
+      "lat": 52.233374,
+      "lng": 21.071149
+    },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 10,
+    "description": "Germany invaded Poland from the west on September 1, 1939, marking the official start of World War II. The Soviet Union invaded from the east on September 17. Poland fell within weeks.",
+    "metadata": {
+      "commander": "Gen. Fedor von Bock (Germany), Marshal Edward Rydz-Śmigły (Poland)",
+      "casualty_estimate": "~200,000 killed or wounded (both sides)"
+    }
+  },
+  {
+    "id": "event_002",
+    "title": "Fall of France",
+    "date": "1940-06-22",
+    "coordinates": {
+      "lat": 48.853495,
+      "lng": 2.348391
+    },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 9,
+    "description": "Following the German breakthrough at the Ardennes and the Dunkirk evacuation, France signed an armistice on June 22, 1940, giving Germany control of northern and western France.",
+    "metadata": {
+      "commander": "Gen. Maxime Weygand (France), Gen. Gerd von Rundstedt (Germany)",
+      "casualty_estimate": "~360,000 French killed, wounded, or captured"
+    }
+  },
+  {
+    "id": "event_003",
+    "title": "Dunkirk Evacuation",
+    "date": "1940-05-26",
+    "coordinates": {
+      "lat": 51.034771,
+      "lng": 2.377252
+    },
+    "type": "evacuation",
+    "side": "allied",
+    "importance": 8,
+    "description": "Operation Dynamo evacuated over 338,000 Allied troops from the beaches of Dunkirk between May 26 and June 4, 1940, using a fleet of naval vessels and civilian boats.",
+    "metadata": {
+      "commander": "Vice-Adm. Bertram Ramsay (Allied)",
+      "casualty_estimate": "~68,000 Allied casualties; 200+ vessels sunk"
+    }
+  },
+  {
+    "id": "event_004",
+    "title": "Battle of Britain",
+    "date": "1940-07-10",
+    "coordinates": {
+      "lat": 51.507446,
+      "lng": -0.127765
+    },
+    "type": "air_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": "The Luftwaffe's sustained air campaign against Britain from July to October 1940 was repelled by the RAF, marking Germany's first major defeat and preventing a planned invasion of Britain.",
+    "metadata": {
+      "commander": "Air Chief Marshal Hugh Dowding (RAF), Reichsmarschall Hermann Göring (Luftwaffe)",
+      "casualty_estimate": "~1,740 RAF aircraft lost; ~1,977 Luftwaffe aircraft lost"
+    }
+  },
+  {
+    "id": "event_005",
+    "title": "Operation Barbarossa",
+    "date": "1941-06-22",
+    "coordinates": {
+      "lat": 53.902472,
+      "lng": 27.561823
+    },
+    "type": "invasion",
+    "side": "axis",
+    "importance": 10,
+    "description": "Germany launched the largest military invasion in history against the Soviet Union on June 22, 1941, opening the Eastern Front — the war's most destructive theater.",
+    "metadata": {
+      "commander": "Field Marshal Fedor von Bock, Gerd von Rundstedt, Wilhelm Ritter von Leeb (Germany)",
+      "casualty_estimate": "~750,000 Axis casualties; ~800,000+ Soviet casualties (first months)"
+    }
+  },
+  {
+    "id": "event_006",
+    "title": "Siege of Leningrad",
+    "date": "1941-09-08",
+    "coordinates": {
+      "lat": 59.960674,
+      "lng": 30.158655
+    },
+    "type": "siege",
+    "side": "axis",
+    "importance": 9,
+    "description": "The German and Finnish siege of Leningrad lasted 872 days (September 1941 – January 1944). The city endured mass starvation but never fell, becoming a symbol of Soviet resistance.",
+    "metadata": {
+      "commander": "Gen. Georg von Küchler (Germany), Marshal Georgy Zhukov (Soviet)",
+      "casualty_estimate": "~1 million civilian deaths; ~1 million Soviet military casualties"
+    }
+  },
+  {
+    "id": "event_007",
+    "title": "Attack on Pearl Harbor",
+    "date": "1941-12-07",
+    "coordinates": {
+      "lat": 21.355775,
+      "lng": -157.999149
+    },
+    "type": "naval_battle",
+    "side": "axis",
+    "importance": 10,
+    "description": "Japan launched a surprise air attack on the US naval base at Pearl Harbor, Hawaii on December 7, 1941, destroying or damaging 19 ships and killing 2,403 Americans. The US declared war on Japan the next day.",
+    "metadata": {
+      "commander": "Adm. Chuichi Nagumo (Japan), Adm. Husband Kimmel (USA)",
+      "casualty_estimate": "2,403 Americans killed; 19 ships sunk or damaged"
+    }
+  },
+  {
+    "id": "event_008",
+    "title": "Battle of El Alamein",
+    "date": "1942-10-23",
+    "coordinates": {
+      "lat": 30.833944,
+      "lng": 28.949268
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": "The Second Battle of El Alamein (October–November 1942) was a decisive Allied victory in North Africa. Gen. Montgomery's Eighth Army broke Rommel's Afrika Korps, turning the tide in the African theater.",
+    "metadata": {
+      "commander": "Gen. Bernard Montgomery (Allied), Field Marshal Erwin Rommel (Axis)",
+      "casualty_estimate": "~13,500 Allied casualties; ~59,000 Axis casualties"
+    }
+  },
+  {
+    "id": "event_009",
+    "title": "Battle of Midway",
+    "date": "1942-06-04",
+    "coordinates": {
+      "lat": 28.2072,
+      "lng": -177.3735
+    },
+    "type": "naval_battle",
+    "side": "allied",
+    "importance": 10,
+    "description": "A decisive naval battle in the Pacific from June 4–7, 1942. US forces ambushed and sank four Japanese fleet carriers, crippling Japanese offensive power and turning the tide in the Pacific.",
+    "metadata": {
+      "commander": "Adm. Chester Nimitz (USA), Adm. Isoroku Yamamoto (Japan)",
+      "casualty_estimate": "~307 US killed, 1 carrier lost; ~3,057 Japanese killed, 4 carriers lost"
+    }
+  },
+  {
+    "id": "event_010",
+    "title": "Battle of Stalingrad",
+    "date": "1942-08-23",
+    "coordinates": {
+      "lat": 48.708191,
+      "lng": 44.515335
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 10,
+    "description": "One of history's bloodiest battles (August 1942 – February 1943). The Soviet encirclement of the German Sixth Army at Stalingrad was a pivotal turning point on the Eastern Front.",
+    "metadata": {
+      "commander": "Gen. Vasily Chuikov (Soviet), Field Marshal Friedrich Paulus (Germany)",
+      "casualty_estimate": "~1.1 million Soviet casualties; ~800,000 Axis casualties"
+    }
+  },
+  {
+    "id": "event_011",
+    "title": "Battle of Guadalcanal",
+    "date": "1942-08-07",
+    "coordinates": {
+      "lat": -9.431077,
+      "lng": 159.955255
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": "The first major Allied offensive in the Pacific (August 1942 – February 1943). The US Marines' seizure and defense of Henderson Field denied Japan a key strategic airbase.",
+    "metadata": {
+      "commander": "Maj. Gen. Alexander Vandegrift (USMC), Gen. Haruyoshi Hyakutake (Japan)",
+      "casualty_estimate": "~7,100 Allied casualties; ~31,000+ Japanese casualties"
+    }
+  },
+  {
+    "id": "event_012",
+    "title": "Battle of Kursk",
+    "date": "1943-07-05",
+    "coordinates": {
+      "lat": 51.727036,
+      "lng": 36.192248
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": "The largest tank battle in history (July–August 1943). Following the failure of Germany's Operation Citadel, the Soviets launched a massive counteroffensive, ending German offensive capability on the Eastern Front.",
+    "metadata": {
+      "commander": "Marshal Georgy Zhukov (Soviet), Field Marshal Erich von Manstein (Germany)",
+      "casualty_estimate": "~860,000 Soviet casualties; ~200,000+ German casualties"
+    }
+  },
+  {
+    "id": "event_013",
+    "title": "D-Day — Normandy Landings",
+    "date": "1944-06-06",
+    "coordinates": {
+      "lat": 49.067771,
+      "lng": 0.313853
+    },
+    "type": "invasion",
+    "side": "allied",
+    "importance": 10,
+    "description": "Operation Overlord on June 6, 1944, was the largest seaborne invasion in history. Allied forces stormed five beaches in Normandy, opening a decisive Western Front against Nazi Germany.",
+    "metadata": {
+      "commander": "Gen. Dwight D. Eisenhower (Allied), Field Marshal Erwin Rommel (Germany)",
+      "casualty_estimate": "~10,000–12,000 Allied casualties; ~4,000–9,000 German casualties"
+    }
+  },
+  {
+    "id": "event_014",
+    "title": "Operation Market Garden",
+    "date": "1944-09-17",
+    "coordinates": {
+      "lat": 51.984257,
+      "lng": 5.910857
+    },
+    "type": "airborne_operation",
+    "side": "allied",
+    "importance": 7,
+    "description": "A bold Allied airborne operation (September 17–25, 1944) aimed at capturing key bridges in the Netherlands. The final bridge at Arnhem was held by Germans, and the operation failed to shorten the war as hoped.",
+    "metadata": {
+      "commander": "Field Marshal Bernard Montgomery (Allied), Gen. Wilhelm Bittrich (Germany)",
+      "casualty_estimate": "~15,000+ Allied casualties; ~8,000 German casualties"
+    }
+  },
+  {
+    "id": "event_015",
+    "title": "Battle of the Bulge",
+    "date": "1944-12-16",
+    "coordinates": {
+      "lat": 50.00231,
+      "lng": 5.717339
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 9,
+    "description": "Germany's last major offensive on the Western Front (December 1944 – January 1945). The hard-fought Allied defense exhausted Germany's last strategic reserves, collapsing resistance in the west.",
+    "metadata": {
+      "commander": "Gen. Anthony McAuliffe (USA, Bastogne), Field Marshal Walter Model (Germany)",
+      "casualty_estimate": "~75,000 Allied casualties; ~67,000–100,000 German casualties"
+    }
+  },
+  {
+    "id": "event_016",
+    "title": "Battle of Iwo Jima",
+    "date": "1945-02-19",
+    "coordinates": {
+      "lat": 24.78033,
+      "lng": 141.320587
+    },
+    "type": "land_battle",
+    "side": "allied",
+    "importance": 8,
+    "description": "A brutal Pacific island-hopping battle (February–March 1945). US Marines captured the island after fierce resistance, securing an airbase vital for air operations against the Japanese mainland.",
+    "metadata": {
+      "commander": "Gen. Holland Smith (USMC), Lt. Gen. Tadamichi Kuribayashi (Japan)",
+      "casualty_estimate": "~26,000 US casualties; nearly all ~21,000 Japanese defenders killed"
+    }
+  },
+  {
+    "id": "event_017",
+    "title": "Fall of Berlin",
+    "date": "1945-04-16",
+    "coordinates": {
+      "lat": 52.517389,
+      "lng": 13.395131
+    },
+    "type": "siege",
+    "side": "allied",
+    "importance": 10,
+    "description": "The Soviet assault on Berlin (April 16 – May 2, 1945) was the final major offensive on the Eastern Front. Hitler died by suicide on April 30; Germany surrendered unconditionally on May 8, 1945.",
+    "metadata": {
+      "commander": "Marshal Georgy Zhukov (Soviet), Gen. Helmuth Weidling (Germany)",
+      "casualty_estimate": "~81,000 Soviet killed; ~92,000–100,000 German killed; 125,000 civilian deaths"
+    }
+  },
+  {
+    "id": "event_018",
+    "title": "Atomic Bombing of Hiroshima",
+    "date": "1945-08-06",
+    "coordinates": {
+      "lat": 34.391724,
+      "lng": 132.451759
+    },
+    "type": "nuclear_strike",
+    "side": "allied",
+    "importance": 10,
+    "description": "The United States dropped an atomic bomb ('Little Boy') on Hiroshima on August 6, 1945 — the first combat use of a nuclear weapon. Approximately 70,000–80,000 people were killed instantly.",
+    "metadata": {
+      "commander": "Col. Paul Tibbets (USAAF, Enola Gay pilot)",
+      "casualty_estimate": "~70,000–80,000 killed instantly; ~90,000–166,000 total deaths by end of 1945"
+    }
+  },
+  {
+    "id": "event_019",
+    "title": "V-E Day — German Surrender",
+    "date": "1945-05-08",
+    "coordinates": {
+      "lat": 49.257789,
+      "lng": 4.031926
+    },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 10,
+    "description": "Victory in Europe Day. Germany signed the unconditional surrender instrument in Reims, France on May 7 (effective May 8, 1945), ending World War II in the European theater.",
+    "metadata": {
+      "commander": "Gen. Alfred Jodl (Germany, signatory), Gen. Walter Bedell Smith (Allied, signatory)",
+      "casualty_estimate": "Total WWII European theater: ~40 million dead"
+    }
+  },
+  {
+    "id": "event_020",
+    "title": "V-J Day — Japanese Surrender",
+    "date": "1945-09-02",
+    "coordinates": {
+      "lat": 35.470012,
+      "lng": 139.847702
+    },
+    "type": "treaty",
+    "side": "allied",
+    "importance": 10,
+    "description": "Victory over Japan Day. Japan signed the formal instrument of surrender aboard USS Missouri in Tokyo Bay on September 2, 1945, officially ending World War II.",
+    "metadata": {
+      "commander": "Gen. Douglas MacArthur (Allied Supreme Commander), Foreign Minister Mamoru Shigemitsu (Japan, signatory)",
+      "casualty_estimate": "Total Pacific theater: ~36 million dead"
+    }
+  }
+]
